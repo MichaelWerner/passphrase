@@ -1,0 +1,12 @@
+# Passphrase generator
+
+# Name of the wordlist file
+diceware_list: wordlist-german.txt
+
+#Location of the wordlist file. Must be an absolute path.
+#Leave blank if in the same folder as the program
+diceware_path:
+
+#Number of words in the passphrase
+#Can be overwritten on the command line
+passphrase_words: 4
