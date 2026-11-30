@@ -46,7 +46,9 @@ if(__name__ == "__main__"):
             number_of_words = int(number_of_words)
             if number_of_words > 0 and number_of_words <= 10:
                 passphrase = create_passphrase(number_of_words)
-                print(passphrase)
+                print("The dashes in the following passphrase are for readability only.")
+                print("They must not be included in the passphrase for the account.")
+                print(f"Your passphrase is:\n{passphrase}")
             else:
                 sys.exit(f"The number of words '{number_of_words}' must be between 1 and 10.")    
         except ValueError:
