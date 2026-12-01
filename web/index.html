@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Passphrase">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0a66d6">
+    <title>Passphrase</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+    <link rel="apple-touch-icon" href="icons/icon-180.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Passphrase</h1>
+
+        <section class="card">
+            <div id="output" class="output" aria-live="polite">&nbsp;</div>
+            <p class="hint">The dashes are optional.</p>
+            <div class="row">
+                <button id="copy" disabled>Copy</button>
+                <button id="copy-plain" disabled>Copy without dashes</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <label for="count">Number of words</label>
+            <div class="row">
+                <input id="count" type="number" inputmode="numeric" min="1" max="10" step="1" value="4">
+                <button id="generate" class="primary" disabled>Generate</button>
+            </div>
+            <p id="strength" class="hint"></p>
+        </section>
+
+        <p id="message" class="message" role="status"></p>
+
+        <section class="card">
+            <p class="label">Wordlist</p>
+            <p id="list-name" class="list-name">loading…</p>
+            <div class="row">
+                <label class="button" for="list-file">Load other list…</label>
+                <input id="list-file" type="file" accept=".txt,text/plain" hidden>
+                <button id="list-reset" hidden>Use default list</button>
+            </div>
+            <p class="hint">7776 words, one per line. EFF format (number, tab, word) works too.
+                The list stays on this device.</p>
+        </section>
+    </main>
+
+    <script src="passphrase.js"></script>
+</body>
+</html>
