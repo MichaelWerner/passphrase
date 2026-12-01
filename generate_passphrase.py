@@ -41,11 +41,10 @@ def check_wordlist(wordlist):
     if len(content) != 7776:
         sys.exit(f"{wordlist} has {len(content)} lines, expected 7776.")
 
-    #no empty entry
+    #no line with a number only
     for word in content:
         if word.isdigit():
             sys.exit(f"{wordlist} has a line with a number but no word: '{word}'")
-
 
     #no duplicates
     seen = set()
