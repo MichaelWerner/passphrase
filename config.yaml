@@ -4,6 +4,8 @@
 diceware_list: wordlist-german.txt
 
 #Location of the wordlist file. Must be an absolute path.
+#No double quotes like "c:\my settings", use single quotes 
+#if the path has spaces like 'c:\my settings'
 #Leave blank if in the same folder as the program
 diceware_path:
 
